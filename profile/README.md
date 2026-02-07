@@ -16,7 +16,7 @@ Currently, contributors wait weeks for manual approval and bank transfers. We cu
 * **Blockchain:** Avalanche C-Chain (Solidity)
 * **Settlement:** Circle USDC
 * **AI Engine:** Google Gemini
-* **Backend:** Node.js / TypeScript
+* **Backend:** Python FastAPI
 * **Frontend:** React / Next.js
 
 ### 🎯 Key Use Cases
