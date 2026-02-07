@@ -15,7 +15,7 @@ Currently, contributors wait weeks for manual approval and bank transfers. We cu
 ### 🛠 Tech Stack
 * **Blockchain:** Avalanche C-Chain (Solidity)
 * **Settlement:** Circle USDC
-* **AI Engine:** Open AI
+* **AI Engine:** Google Gemini
 * **Backend:** Node.js / TypeScript
 * **Frontend:** React / Next.js
 
